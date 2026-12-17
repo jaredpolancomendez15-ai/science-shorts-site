@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Science Shorts Studio — Creator Publishing Pipeline</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #131b31;
+      --text: #e6edf7;
+      --muted: #9db0ce;
+      --accent: #facc15;
+      --border: #243252;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172445 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(250, 204, 21, 0.14);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 2.2rem; margin: 0 0 12px; line-height: 1.2; }
+    h2 { font-size: 1.25rem; margin-top: 28px; color: var(--accent); }
+    p, li { color: var(--muted); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-top: 24px;
+    }
+    nav {
+      margin-top: 32px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Creator Automation Tool</span>
+    <h1>TikTok Shorts Science Pipeline</h1>
+    <p>
+      <strong>TikTok Shorts Science Pipeline</strong> is a private desktop creator workflow built to
+      produce and publish original short-form educational science mini-documentaries to the creator's
+      own YouTube and TikTok channels using official platform APIs.
+    </p>
+
+    <div class="card">
+      <h2>How the Application Works</h2>
+      <ul>
+        <li><strong>Educational Content Production:</strong> Generates original, fact-checked short-form science scripts, narration, synchronized captions, and 9:16 visual scenes locally on the creator's workstation.</li>
+        <li><strong>Official YouTube Publishing:</strong> Uses the official <em>YouTube Data API v3</em> (OAuth 2.0 <code>youtube.upload</code> scope) to upload original vertical videos to the authorized owner's channel with proper synthetic media disclosure (<code>containsSyntheticMedia</code>).</li>
+        <li><strong>Official TikTok Drafts / Inbox Upload:</strong> Uses the official <em>TikTok Content Posting API</em> (<code>video.upload</code> scope) to deliver rendered videos directly to the creator's TikTok Inbox as drafts for review and publication.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Transparency &amp; Data Handling</h2>
+      <p>
+        This software is operated exclusively by its owner for personal channel management. It does not
+        collect, sell, share, or store third-party user data on external servers. OAuth tokens remain
+        stored locally on the creator's workstation and can be revoked at any time from Google Account
+        Permissions or TikTok App Settings.
+      </p>
+    </div>
+
+    <nav>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="mailto:jaredpolancomendez15@gmail.com">Contact Developer</a>
+    </nav>
+
+    <footer>
+      &copy; 2026 TikTok Shorts Science Pipeline &middot; Contact: jaredpolancomendez15@gmail.com
+    </footer>
+  </main>
+</body>
+</html>
